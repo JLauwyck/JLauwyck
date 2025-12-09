@@ -3,7 +3,7 @@
 
 Full-time ICT Coordinator at <a href="https://www.tsaam.be">'t Saam</a>.
 
-I’m currently developing several internal and external Laravel (TALL stack) applications—such as <a href="https://webshop.tsaam.be/">our school’s webshop</a>—to streamline and automate administrative processes 🤖. 
+I’m currently developing several internal and external Laravel (TALL stack) applications (such as <a href="https://webshop.tsaam.be/">our school’s webshop</a>) to streamline and automate administrative processes 🤖. 
 These projects focus on improving efficiency, reducing manual work, and creating user-friendly tools for staff, students, and parents.
 
 In my free time, I’m teaching myself Python by solving challenges from <a href="https://projecteuler.net/about">Project Euler</a> and <a href="https://adventofcode.com/2025/about">Advent of Code</a> to sharpen my problem-solving skills 🐍.
